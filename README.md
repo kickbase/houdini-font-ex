@@ -41,6 +41,6 @@ Esc や一覧外クリックで閉じた場合は、一覧を開く前のフォ�
 
 ## 解説記事
 
-Zenn（Houdini Advent Calendar 2026 予定）: 記事公開後に URL を追記します。
+- [Houdini: ホバープレビュー付きFont SOP](https://zenn.dev/kickbase/articles/bf79b4bd86a7c3)（Zenn、Houdini Advent Calendar 2026）
 
 リポジトリ: https://github.com/kickbase/houdini-font-ex
